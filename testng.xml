@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Yatra Holiday Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.yatra.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Holiday Package Search">
+        <classes>
+            <class name="com.yatra.tests.HolidaySearchTest"/>
+        </classes>
+    </test>
+</suite>
